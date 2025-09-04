@@ -1,0 +1,35 @@
+*{
+    margin:auto;
+    box-sizing: border-box;
+}
+.parent{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top:10%;
+    height:30vh;
+    width:30vw;
+    box-shadow: 10px 20px 30px #bc6c25;
+    border-radius: 25px;
+    background-color: #d4a373;
+    object-fit: contain;
+}
+p{
+    font-size: 32px;
+}
+.btn{
+    padding:15px;
+    background-color: #e9edc9;
+    border:none;
+    font-weight: 600;
+}
+#s{
+    display: flex;
+    justify-content: space-a;
+    gap:40px;
+}
+h1{
+    text-align: center;
+    margin:60px;
+}
